@@ -2,6 +2,8 @@
 
 3W Full Stack Internship Assignment — Task 1. A minimal social feed (TaskPlanet-inspired) where users sign up, post text/images, like, and comment in real time.
 
+## Live  - https://social-post-app-beige.vercel.app/ 
+
 ## Features
 - Email/password signup & login (JWT auth, bcrypt hashing)
 - Create posts: text only, image only, or both
